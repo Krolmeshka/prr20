@@ -1,0 +1,10 @@
+C:\Users\krolm\source\repos\prr20\prr20\bin\Debug\prr20.exe.config
+C:\Users\krolm\source\repos\prr20\prr20\bin\Debug\prr20.exe
+C:\Users\krolm\source\repos\prr20\prr20\bin\Debug\prr20.pdb
+C:\Users\krolm\source\repos\prr20\prr20\obj\Debug\prr20.csproj.AssemblyReference.cache
+C:\Users\krolm\source\repos\prr20\prr20\obj\Debug\prr20.Form1.resources
+C:\Users\krolm\source\repos\prr20\prr20\obj\Debug\prr20.Properties.Resources.resources
+C:\Users\krolm\source\repos\prr20\prr20\obj\Debug\prr20.csproj.GenerateResource.cache
+C:\Users\krolm\source\repos\prr20\prr20\obj\Debug\prr20.csproj.CoreCompileInputs.cache
+C:\Users\krolm\source\repos\prr20\prr20\obj\Debug\prr20.exe
+C:\Users\krolm\source\repos\prr20\prr20\obj\Debug\prr20.pdb
